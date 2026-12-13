@@ -11,8 +11,8 @@ Practice code for building with the Claude API. Each lesson runs against the rea
 ## Setup
 
 ```bash
-git clone https://github.com/tirumani-ai/build_with_claude_like_dev.git
-cd build_with_claude_like_dev/shopassist
+git clone https://github.com/tirumani-ai/build-with-claude-like-dev.git
+cd build-with-claude-like-dev/shopassist
 python3 -m venv .venv && source .venv/bin/activate      # Python 3.10+
 pip install -r requirements.txt
 cp .env.example .env                                    # put your key in .env, never in the code
