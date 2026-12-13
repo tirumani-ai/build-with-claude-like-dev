@@ -1,0 +1,37 @@
+[
+  {
+    "order_id": "ORD-12345678",
+    "item": "blue jacket",
+    "reason": "too_small",
+    "email": "001.txt",
+    "status": "ok"
+  },
+  {
+    "order_id": null,
+    "item": "shoes",
+    "reason": "damaged",
+    "email": "002.txt",
+    "status": "needs review"
+  },
+  {
+    "order_id": "ORD-87654321",
+    "item": "backpack",
+    "reason": "too_big",
+    "email": "003.txt",
+    "status": "ok"
+  },
+  {
+    "order_id": null,
+    "item": "headphones",
+    "reason": "damaged",
+    "email": "004.txt",
+    "status": "needs review"
+  },
+  {
+    "order_id": "ORD-11112222",
+    "item": "lamp",
+    "reason": "other",
+    "email": "005.txt",
+    "status": "ok"
+  }
+]
